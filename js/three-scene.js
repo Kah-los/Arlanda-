@@ -138,35 +138,37 @@
       const z = Math.sin(theta) * radiusAtY;
       i++;
 
-      // Skip the face-forward region so the wig reads as hair, not a helmet
+      // Only the face oval stays bare — hair frames temples, crown, nape and back
       const facing = z;
-      if (facing > 0.42 && Math.abs(x) < 0.4 && yNorm > -0.18) continue;
-      if (yNorm < -0.55) continue;
+      if (facing > 0.4 && Math.abs(x) < 0.46 && yNorm > -0.22) continue;
+      if (yNorm < -0.58) continue;
+      if (yNorm > 0.94) continue; // keep the crown pole clear of clumping
 
       const headCenter = new THREE.Vector3(0, 0.18, 0);
       const headRadii = new THREE.Vector3(0.92, 1.18, 0.96);
       const root = new THREE.Vector3(
-        headCenter.x + x * headRadii.x * 0.98,
-        headCenter.y + yNorm * headRadii.y * 0.98,
-        headCenter.z + z * headRadii.z * 0.98
+        headCenter.x + x * headRadii.x * 0.985,
+        headCenter.y + yNorm * headRadii.y * 0.985,
+        headCenter.z + z * headRadii.z * 0.985
       );
+
       const curve = strandCurve(root, rand, lengthMul, curlAmount);
-      const radius = 0.026 + rand() * 0.014;
-      const tubeGeo = new THREE.TubeGeometry(curve, 18, radius, 5, false);
+      const radius = 0.02 + rand() * 0.012;
+      const tubeGeo = new THREE.TubeGeometry(curve, 20, radius, 6, false);
 
       const tint = baseColor.clone();
-      const variance = 0.95 + rand() * 0.55;
+      const variance = 0.92 + rand() * 0.5;
       tint.multiplyScalar(variance);
       // Lift the tips toward a soft highlight for that studio "shine" read
       const mat = new THREE.MeshPhysicalMaterial({
         color: tint,
-        roughness: 0.32 + rand() * 0.12,
-        metalness: 0.06,
-        clearcoat: 0.55,
-        clearcoatRoughness: 0.25,
-        sheen: 0.6,
+        roughness: 0.28 + rand() * 0.12,
+        metalness: 0.05,
+        clearcoat: 0.65,
+        clearcoatRoughness: 0.2,
+        sheen: 0.7,
         sheenColor: new THREE.Color(PALETTE.goldSoft),
-        sheenRoughness: 0.4
+        sheenRoughness: 0.35
       });
 
       const strand = new THREE.Mesh(tubeGeo, mat);
@@ -274,8 +276,12 @@
     fill.position.set(-4, 1.4, 2.4);
     scene.add(fill);
 
-    const rim = new THREE.PointLight(PALETTE.gold, 1.2 * intensity, 14, 2);
+    const rim = new THREE.PointLight(PALETTE.gold, 1.7 * intensity, 14, 2);
     rim.position.set(-2.4, 2.2, -3.2);
+
+    const glint = new THREE.PointLight(PALETTE.goldSoft, 0.9 * intensity, 12, 2);
+    glint.position.set(2.6, 1.6, 3.4);
+    scene.add(glint);
     scene.add(rim);
 
     const ambient = new THREE.AmbientLight(0x223a30, 0.35 * intensity);
@@ -337,7 +343,7 @@
     const head = buildHead();
     rig.add(head);
 
-    const wig = buildWig({ seed: 7, colorHex: 0x4a2e1c, density: 260, length: 1.5, texture: 'Body Wave' });
+    const wig = buildWig({ seed: 7, colorHex: 0x2a1c12, density: 280, length: 1.6, texture: 'Body Wave' });
     wig.group.position.copy(head.position);
     rig.add(wig.group);
 
@@ -448,7 +454,7 @@
     const wig = buildWig({
       seed: (seedBase % 11) + 2,
       colorHex: initialColor,
-      density: 150,
+      density: 240,
       length: lengthToMultiplier(product.length),
       texture: product.texture
     });
