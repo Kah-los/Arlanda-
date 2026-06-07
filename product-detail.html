@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Product — KINVARA</title>
+  <meta name="description" content="Explore a KINVARA piece in interactive 3D — rotate, compare shades, read specs, care guidance and verified client reviews.">
+  <meta name="theme-color" content="#0d3e2d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="product-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-loader" aria-hidden="true"><span class="loader-mark">KINVARA</span><div class="loader-bar"></div></div>
+
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a href="index.html" class="brand" aria-label="KINVARA — home"><strong>KINVARA</strong><span>Premium Hair Collective</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="products.html?category=wigs">Wigs</a>
+        <a href="products.html?category=bundles">Bundles</a>
+        <a href="faq.html">FAQ &amp; Care</a>
+        <a href="account.html">Account</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" href="account.html" aria-label="Your account"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Z" stroke="currentColor" stroke-width="1.4"/><path d="M4 20.5c1-3.6 4.4-6 8-6s7 2.4 8 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>
+        <button class="icon-btn" data-cart-trigger aria-label="Open cart"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h12l-1.2 11a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8Z" stroke="currentColor" stroke-width="1.4"/><path d="M9 8a3 3 0 1 1 6 0" stroke="currentColor" stroke-width="1.4"/></svg><span class="badge-count" data-cart-count style="display:none">0</span></button>
+        <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" style="padding-top: calc(var(--header-height) + var(--space-lg))">
+      <div class="wrap" data-product-detail>
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a><span class="sep">/</span>
+          <a href="products.html" data-crumb-category>Shop</a><span class="sep">/</span>
+          <span data-crumb-name>Product</span>
+        </div>
+
+        <div class="pd-grid">
+          <!-- 3D stage -->
+          <div class="pd-stage" data-pd-stage role="img" aria-label="Interactive 3D preview — drag to rotate">
+            <div class="pd-swatches" data-pd-colors></div>
+            <div class="pd-stage-hint">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 9V5a3 3 0 1 1 6 0v8M9 9 6 7m3 2-2 3m11-3-2.5 9a3 3 0 0 1-3 2H11a4 4 0 0 1-3-1.5L4 13" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Drag to rotate · <span data-pd-color-label>Jet Black</span>
+            </div>
+          </div>
+
+          <!-- Info -->
+          <div class="pd-info">
+            <span class="product-cat" data-pd-category>Category</span>
+            <h1 data-pd-title>Loading piece…</h1>
+            <div class="pd-rating-row">
+              <span class="stars" aria-hidden="true" data-pd-stars></span>
+              <span data-pd-rating-text></span>
+            </div>
+            <div class="pd-price-row">
+              <span class="price" data-pd-price>GH₵ 0.00</span>
+              <span class="price-old" data-pd-price-old style="display:none"></span>
+            </div>
+            <p class="pd-desc" data-pd-desc></p>
+
+            <div class="option-group" style="display:none">
+              <span class="option-label">Shade</span>
+              <div class="option-pills" data-pd-colors-pills></div>
+            </div>
+            <div class="option-group" style="display:none">
+              <span class="option-label">Length</span>
+              <div class="option-pills" data-pd-lengths></div>
+            </div>
+
+            <div class="option-group">
+              <span class="option-label">Quantity</span>
+              <div class="qty-stepper">
+                <button type="button" data-qty-decrease aria-label="Decrease quantity">−</button>
+                <input type="number" min="1" max="99" value="1" data-pd-qty aria-label="Quantity">
+                <button type="button" data-qty-increase aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+
+            <div class="pd-actions">
+              <button class="btn btn-primary" data-pd-add>Add to Cart</button>
+              <button class="btn btn-ghost" data-pd-wishlist aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7.5-4.7-10-9.3C.5 8.4 2.4 5 6 5c2 0 3.6 1 6 3.4C14.4 6 16 5 18 5c3.6 0 5.5 3.4 4 6.7C19.5 16.3 12 21 12 21Z" stroke="currentColor" stroke-width="1.4"/></svg>
+                <span>Add to Wishlist</span>
+              </button>
+            </div>
+
+            <ul data-pd-highlights style="display:grid; gap:8px; color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: var(--space-md);"></ul>
+
+            <div class="trust-row">
+              <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7h13l5 5v5h-2m-3 0H8m-5 0V7Zm0 0 2-3h9l2 3" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><circle cx="7.5" cy="17.5" r="1.6" stroke="currentColor" stroke-width="1.3"/><circle cx="17" cy="17.5" r="1.6" stroke="currentColor" stroke-width="1.3"/></svg> Nationwide delivery</div>
+              <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m12 3 7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg> Quality guaranteed</div>
+              <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 10h18M7 15h2m4 0h4M5 6h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.3"/></svg> MoMo · Vodafone Cash · COD</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="pd-tabs">
+          <div class="tab-list" role="tablist">
+            <button class="tab-btn is-active" role="tab" aria-controls="tab-specs" aria-selected="true">Specifications</button>
+            <button class="tab-btn" role="tab" aria-controls="tab-care">Care Guide</button>
+            <button class="tab-btn" role="tab" aria-controls="tab-reviews">Reviews <span data-pd-review-count></span></button>
+          </div>
+          <div id="tab-specs" class="tab-panel is-active" role="tabpanel">
+            <table class="spec-table" data-pd-specs></table>
+          </div>
+          <div id="tab-care" class="tab-panel" role="tabpanel">
+            <div class="feature-list" data-pd-care style="margin-top:0"></div>
+          </div>
+          <div id="tab-reviews" class="tab-panel" role="tabpanel">
+            <div class="review-summary" data-pd-review-summary></div>
+            <div data-pd-reviews></div>
+          </div>
+        </div>
+
+        <!-- Related -->
+        <div class="section-head" style="margin-top: var(--space-2xl)">
+          <div><p class="eyebrow">Complete the Edit</p><h2>You may also love</h2></div>
+        </div>
+        <div class="related-track" data-pd-related></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom">
+        <span>© 2026 KINVARA Premium Hair Collective. All rights reserved.</span>
+        <span>Accra, Ghana · GMT · Prices shown in GH₵</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/three-scene.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    // Mirror generated swatches into the "Shade" option group beneath the price.
+    document.addEventListener('DOMContentLoaded', function () {
+      var observer = new MutationObserver(function () {
+        var src = document.querySelector('[data-pd-colors]');
+        var dest = document.querySelector('[data-pd-colors-pills]');
+        if (src && dest && src.children.length && !dest.dataset.synced) {
+          dest.dataset.synced = '1';
+          dest.closest('.option-group').style.display = '';
+          Array.from(src.children).forEach(function (swatch) {
+            var pill = document.createElement('button');
+            pill.type = 'button';
+            pill.className = 'pill' + (swatch.classList.contains('is-active') ? ' is-active' : '');
+            pill.textContent = swatch.getAttribute('aria-label');
+            pill.addEventListener('click', function () { swatch.click(); syncPills(); });
+            dest.appendChild(pill);
+          });
+          function syncPills() {
+            Array.from(dest.children).forEach(function (p, i) {
+              p.classList.toggle('is-active', src.children[i].classList.contains('is-active'));
+            });
+          }
+          src.addEventListener('click', syncPills);
+        }
+      });
+      observer.observe(document.querySelector('[data-pd-colors]'), { childList: true });
+    });
+  </script>
+</body>
+</html>

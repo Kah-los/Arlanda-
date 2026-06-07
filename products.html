@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shop the Collection — KINVARA</title>
+  <meta name="description" content="Browse KINVARA's full collection — premium wigs, extensions, care rituals, accessories and bundles. Filter by category, search and sort, with prices in GH₵.">
+  <meta name="theme-color" content="#0d3e2d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="products">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-loader" aria-hidden="true"><span class="loader-mark">KINVARA</span><div class="loader-bar"></div></div>
+
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a href="index.html" class="brand" aria-label="KINVARA — home"><strong>KINVARA</strong><span>Premium Hair Collective</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html" aria-current="page">Shop</a>
+        <a href="products.html?category=wigs">Wigs</a>
+        <a href="products.html?category=bundles">Bundles</a>
+        <a href="faq.html">FAQ &amp; Care</a>
+        <a href="account.html">Account</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" href="account.html" aria-label="Your account"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Z" stroke="currentColor" stroke-width="1.4"/><path d="M4 20.5c1-3.6 4.4-6 8-6s7 2.4 8 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>
+        <button class="icon-btn" data-cart-trigger aria-label="Open cart"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h12l-1.2 11a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8Z" stroke="currentColor" stroke-width="1.4"/><path d="M9 8a3 3 0 1 1 6 0" stroke="currentColor" stroke-width="1.4"/></svg><span class="badge-count" data-cart-count style="display:none">0</span></button>
+        <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="breadcrumbs"><a href="index.html">Home</a><span class="sep">/</span><span>Shop</span></div>
+        <p class="eyebrow">The Full Collection</p>
+        <h1>Considered pieces, finished by hand.</h1>
+        <p class="lede">Filter by category, search by texture or name, and sort to find the piece that completes your edit — every price shown in Ghana Cedis.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="toolbar">
+          <div class="filters-bar" role="group" aria-label="Filter by category">
+            <button class="chip" data-filter-chip="all">All Pieces</button>
+            <button class="chip" data-filter-chip="wigs">Wigs</button>
+            <button class="chip" data-filter-chip="extensions">Extensions</button>
+            <button class="chip" data-filter-chip="care">Care</button>
+            <button class="chip" data-filter-chip="accessories">Accessories</button>
+            <button class="chip" data-filter-chip="bundles">Bundles</button>
+          </div>
+          <div style="display:flex; gap: var(--space-2xs); flex-wrap: wrap;">
+            <div class="search-field">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.4"/><path d="m20 20-3-3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              <label class="visually-hidden" for="product-search">Search products</label>
+              <input id="product-search" type="search" placeholder="Search by name or texture…" data-product-search>
+            </div>
+            <label class="visually-hidden" for="product-sort">Sort products</label>
+            <select id="product-sort" class="sort-select" data-product-sort>
+              <option value="featured">Sort: Featured</option>
+              <option value="newest">Newest Arrivals</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+            </select>
+          </div>
+        </div>
+        <p class="lede" data-result-meta style="margin-bottom: var(--space-md); font-size: 0.86rem;"></p>
+        <div class="product-grid" data-product-grid aria-live="polite"></div>
+        <nav class="pagination" data-pagination aria-label="Catalogue pagination"></nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom: 1rem; display:inline-flex"><strong>KINVARA</strong><span>Premium Hair Collective</span></a>
+          <p class="lede">Luxury hair, designed and finished for the Ghanaian woman.</p>
+        </div>
+        <div><h5>Shop</h5><ul>
+          <li><a href="products.html?category=wigs">Wigs</a></li>
+          <li><a href="products.html?category=extensions">Extensions</a></li>
+          <li><a href="products.html?category=care">Care</a></li>
+          <li><a href="products.html?category=bundles">Bundles</a></li>
+        </ul></div>
+        <div><h5>Support</h5><ul>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="faq.html#shipping">Shipping Info</a></li>
+          <li><a href="faq.html#returns">Returns &amp; Exchanges</a></li>
+        </ul></div>
+        <div><h5>Company</h5><ul>
+          <li><a href="index.html#brand-story">Our Craft</a></li>
+          <li><a href="account.html">My Account</a></li>
+          <li><a href="admin/login.html">Studio Login</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 KINVARA Premium Hair Collective. All rights reserved.</span>
+        <span>Accra, Ghana · GMT · Prices shown in GH₵</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/three-scene.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

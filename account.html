@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>My Account — KINVARA</title>
+  <meta name="description" content="Manage your KINVARA account — order history and tracking, saved wishlist, and account settings.">
+  <meta name="theme-color" content="#0d3e2d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="account">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-loader" aria-hidden="true"><span class="loader-mark">KINVARA</span><div class="loader-bar"></div></div>
+
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a href="index.html" class="brand" aria-label="KINVARA — home"><strong>KINVARA</strong><span>Premium Hair Collective</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="products.html?category=wigs">Wigs</a>
+        <a href="faq.html">FAQ &amp; Care</a>
+        <a href="account.html" aria-current="page">Account</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" data-cart-trigger aria-label="Open cart"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h12l-1.2 11a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8Z" stroke="currentColor" stroke-width="1.4"/><path d="M9 8a3 3 0 1 1 6 0" stroke="currentColor" stroke-width="1.4"/></svg><span class="badge-count" data-cart-count style="display:none">0</span></button>
+        <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" style="padding-bottom: var(--space-md)">
+      <div class="wrap">
+        <div class="breadcrumbs"><a href="index.html">Home</a><span class="sep">/</span><span>My Account</span></div>
+        <p class="eyebrow">Welcome back</p>
+        <h1>Akosua Mensah</h1>
+        <p class="lede">akosua.mensah@email.com · Member since March 2025</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: var(--space-md)">
+      <div class="wrap account-layout" data-account>
+        <nav class="account-nav" aria-label="Account sections">
+          <button class="is-active" data-account-nav="orders">Order History</button>
+          <button data-account-nav="wishlist">Wishlist</button>
+          <button data-account-nav="addresses">Addresses</button>
+          <button data-account-nav="settings">Account Settings</button>
+        </nav>
+
+        <div>
+          <div class="account-panel is-active" data-account-panel="orders">
+            <div class="section-head"><div><h2 style="margin-bottom:4px;">Order History</h2><p class="lede">Track active deliveries and revisit past orders.</p></div></div>
+            <div data-account-orders></div>
+          </div>
+
+          <div class="account-panel" data-account-panel="wishlist">
+            <div class="section-head"><div><h2 style="margin-bottom:4px;">Your Wishlist</h2><p class="lede">Pieces you've saved for later — synced across your devices.</p></div></div>
+            <div data-account-wishlist></div>
+          </div>
+
+          <div class="account-panel" data-account-panel="addresses">
+            <div class="section-head"><div><h2 style="margin-bottom:4px;">Saved Addresses</h2><p class="lede">Manage the addresses used at checkout for faster delivery.</p></div></div>
+            <div class="info-grid">
+              <div class="info-card">
+                <h3>Home — Accra</h3>
+                <p>12 Cantonments Road, Airport Residential Area<br>Accra, Greater Accra<br>+233 24 000 0000</p>
+                <div class="row-actions" style="margin-top: var(--space-sm)"><button>Edit</button><button class="danger">Remove</button></div>
+              </div>
+              <div class="info-card">
+                <h3>Office — Tema</h3>
+                <p>Community 9, Site 12<br>Tema, Greater Accra<br>+233 20 000 0000</p>
+                <div class="row-actions" style="margin-top: var(--space-sm)"><button>Edit</button><button class="danger">Remove</button></div>
+              </div>
+            </div>
+            <button class="btn" style="margin-top: var(--space-md)">+ Add New Address</button>
+          </div>
+
+          <div class="account-panel" data-account-panel="settings">
+            <div class="section-head"><div><h2 style="margin-bottom:4px;">Account Settings</h2><p class="lede">Update your personal details and notification preferences.</p></div></div>
+            <form data-account-settings>
+              <div class="form-grid">
+                <div class="field"><label for="acc-name">Full name</label><input id="acc-name" type="text" value="Akosua Mensah"></div>
+                <div class="field"><label for="acc-email">Email</label><input id="acc-email" type="email" value="akosua.mensah@email.com"></div>
+                <div class="field"><label for="acc-phone">Phone</label><input id="acc-phone" type="tel" value="+233 24 000 0000"></div>
+                <div class="field"><label for="acc-pass">New password</label><input id="acc-pass" type="password" placeholder="Leave blank to keep current"></div>
+              </div>
+              <div class="panel" style="margin-top: var(--space-lg)">
+                <div class="toggle-row">
+                  <div><strong>Order &amp; shipping updates</strong><p>SMS and email notifications about your delivery status.</p></div>
+                  <label class="switch"><input type="checkbox" checked><span class="switch-track"></span></label>
+                </div>
+                <div class="toggle-row">
+                  <div><strong>New arrivals &amp; private sales</strong><p>Be first to know about restocks and seasonal edits.</p></div>
+                  <label class="switch"><input type="checkbox" checked><span class="switch-track"></span></label>
+                </div>
+                <div class="toggle-row">
+                  <div><strong>Styling tips &amp; care reminders</strong><p>Occasional guidance to help your pieces last longer.</p></div>
+                  <label class="switch"><input type="checkbox"><span class="switch-track"></span></label>
+                </div>
+              </div>
+              <button class="btn btn-primary" type="submit" style="margin-top: var(--space-md)">Save Changes</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom">
+        <span>© 2026 KINVARA Premium Hair Collective. All rights reserved.</span>
+        <span>Accra, Ghana · GMT · Prices shown in GH₵</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/three-scene.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

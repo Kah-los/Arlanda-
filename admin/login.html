@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Studio Login — KINVARA Admin</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0d3e2d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-admin-page="login">
+  <div class="auth-shell">
+    <div class="auth-card">
+      <a href="../index.html" class="brand"><strong>KINVARA</strong><span>Studio Console</span></a>
+      <p class="lede center">Sign in to manage products, orders, collections and store configuration.</p>
+      <form data-admin-login>
+        <div class="field">
+          <label for="admin-email">Email address</label>
+          <input id="admin-email" type="email" required autocomplete="username" value="admin@kinvara.studio">
+        </div>
+        <div class="field">
+          <label for="admin-password">Password</label>
+          <input id="admin-password" type="password" required autocomplete="current-password" value="••••••••••">
+        </div>
+        <label class="checkbox-row">
+          <input type="checkbox" checked>
+          <span>Keep me signed in on this device</span>
+        </label>
+        <button class="btn btn-primary btn-block" type="submit">Sign In to Studio</button>
+      </form>
+      <p class="auth-foot">Forgot your password? Contact your studio administrator.</p>
+      <div class="demo-hint">Demo console — enter any credentials and select "Sign In" to explore the admin experience. No real authentication is performed.</div>
+    </div>
+  </div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
